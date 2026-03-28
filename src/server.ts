@@ -9,8 +9,9 @@ const app = express();
 connectDB();
 
 app.use(cors({
-  origin: process.env.FRONTEND_URL || "*"
+  origin: "*" 
 }));
+
 app.use(express.json());
 
 app.use("/api/notes", noteRoutes);
